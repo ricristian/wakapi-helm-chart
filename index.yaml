@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   wakapi:
   - apiVersion: v2
+    appVersion: 2.20.2
+    created: "2026-12-30T00:27:12.400052591Z"
+    description: A Helm chart for self hosted Wakapi server
+    digest: 47d1a18487616c193b5942b62cd8529c6f49662dc2e25065cbaea22c4e83d5eb
+    name: wakapi
+    type: application
+    urls:
+    - https://github.com/ricristian/wakapi-helm-chart/releases/download/wakapi-1.0.48/wakapi-1.0.48.tgz
+    version: 1.0.48
+  - apiVersion: v2
     appVersion: 2.20.1
     created: "2026-12-29T00:31:10.191676616Z"
     description: A Helm chart for self hosted Wakapi server
@@ -451,4 +461,4 @@ entries:
     urls:
     - https://github.com/ricristian/wakapi-helm-chart/releases/download/wakapi-1.0.2/wakapi-1.0.2.tgz
     version: 1.0.2
-generated: "2026-12-29T00:31:10.191893793Z"
+generated: "2026-12-30T00:27:12.400401788Z"
